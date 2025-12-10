@@ -396,7 +396,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 <div align="center">
 
-**Made with ❤️ and Python**
+By Mustafa Faham
 
 ⭐ Star this repo if you find it useful!
 
